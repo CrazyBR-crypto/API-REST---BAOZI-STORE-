@@ -1,0 +1,35 @@
+digraph UseCases {
+  graph [rankdir=LR, bgcolor="white", pad="0.25", nodesep="0.22", ranksep="0.55", splines=ortho, fontname="Arial", label="DIAGRAMA DE CASO DE USO - API REST BAOZI STORE", labelloc=t, fontsize=20];
+  node [fontname="Arial", fontsize=10, color="#17365D", fontcolor="#17365D"];
+  edge [color="#425466", penwidth=1.0];
+  actor [shape=plaintext, label="Usuário da API", fontsize=12];
+  subgraph cluster_api {
+    label="API REST - Baozi Store";
+    color="#17365D"; penwidth=1.5; style="rounded"; margin=18;
+    subgraph cluster_clientes {
+      label="Cliente"; color="#9DB7D5"; style="rounded";
+      c1 [shape=ellipse, label="Cadastrar cliente\n(POST)"];
+      c2 [shape=ellipse, label="Listar clientes\n(GET)"];
+      c3 [shape=ellipse, label="Consultar cliente por ID\n(GET /{id})"];
+      c4 [shape=ellipse, label="Atualizar cliente\n(PUT /{id})"];
+      c5 [shape=ellipse, label="Excluir cliente\n(DELETE /{id})"];
+    }
+    subgraph cluster_produtos {
+      label="Produto"; color="#9DB7D5"; style="rounded";
+      p1 [shape=ellipse, label="Cadastrar produto\n(POST)"];
+      p2 [shape=ellipse, label="Listar produtos\n(GET)"];
+      p3 [shape=ellipse, label="Consultar produto por ID\n(GET /{id})"];
+      p4 [shape=ellipse, label="Atualizar produto\n(PUT /{id})"];
+      p5 [shape=ellipse, label="Excluir produto\n(DELETE /{id})"];
+    }
+    subgraph cluster_pedidos {
+      label="Pedido"; color="#9DB7D5"; style="rounded";
+      o1 [shape=ellipse, label="Registrar pedido\n(POST)"];
+      o2 [shape=ellipse, label="Listar pedidos\n(GET)"];
+      o3 [shape=ellipse, label="Consultar pedido por ID\n(GET /{id})"];
+      o4 [shape=ellipse, label="Atualizar pedido\n(PUT /{id})"];
+      o5 [shape=ellipse, label="Excluir pedido\n(DELETE /{id})"];
+    }
+  }
+  actor -> {c1 c2 c3 c4 c5 p1 p2 p3 p4 p5 o1 o2 o3 o4 o5};
+}

@@ -1,0 +1,11 @@
+/Users/luis/Downloads/baozi-store-api/src/main/java/br/com/baozi/store/BaoziStoreApplication.java
+/Users/luis/Downloads/baozi-store-api/src/main/java/br/com/baozi/store/controller/ClienteController.java
+/Users/luis/Downloads/baozi-store-api/src/main/java/br/com/baozi/store/controller/PedidoController.java
+/Users/luis/Downloads/baozi-store-api/src/main/java/br/com/baozi/store/controller/ProdutoController.java
+/Users/luis/Downloads/baozi-store-api/src/main/java/br/com/baozi/store/model/Cliente.java
+/Users/luis/Downloads/baozi-store-api/src/main/java/br/com/baozi/store/model/Pedido.java
+/Users/luis/Downloads/baozi-store-api/src/main/java/br/com/baozi/store/model/Produto.java
+/Users/luis/Downloads/baozi-store-api/src/main/java/br/com/baozi/store/repository/ClienteRepository.java
+/Users/luis/Downloads/baozi-store-api/src/main/java/br/com/baozi/store/repository/PedidoRepository.java
+/Users/luis/Downloads/baozi-store-api/src/main/java/br/com/baozi/store/repository/ProdutoRepository.java
+/Users/luis/Downloads/baozi-store-api/src/main/java/br/com/baozi/store/service/PedidoService.java

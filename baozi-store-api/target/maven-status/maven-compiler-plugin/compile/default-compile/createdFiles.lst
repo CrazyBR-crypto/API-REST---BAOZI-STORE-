@@ -1,0 +1,11 @@
+br/com/baozi/store/repository/ProdutoRepository.class
+br/com/baozi/store/model/Cliente.class
+br/com/baozi/store/repository/PedidoRepository.class
+br/com/baozi/store/controller/PedidoController.class
+br/com/baozi/store/model/Pedido.class
+br/com/baozi/store/controller/ClienteController.class
+br/com/baozi/store/model/Produto.class
+br/com/baozi/store/service/PedidoService.class
+br/com/baozi/store/repository/ClienteRepository.class
+br/com/baozi/store/controller/ProdutoController.class
+br/com/baozi/store/BaoziStoreApplication.class
